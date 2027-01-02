@@ -18,13 +18,20 @@
 .credit-line,.credit-note{margin:0 0 12px;font-size:1rem;line-height:1.6}
 .credit-note{color:var(--muted);margin:0}
 .credit-privacy{display:block;text-align:center;margin-top:18px;font-size:.875rem}
+
+.download-count{display:flex;align-items:center;gap:14px;max-width:100%;margin:20px 0 0;padding:14px 18px;border:1px solid var(--line,#394338);border-radius:14px;background:#1a2118;color:var(--text,#f1f3eb)}
+.download-count-icon{width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;border:1px solid #45563a;border-radius:12px;background:#283725;color:var(--accent,#b7d978)}
+.download-count-number{display:block;color:var(--accent,#b7d978);font-size:clamp(1.7rem,5vw,2.1rem);font-weight:850;font-variant-numeric:tabular-nums;line-height:1.15}
+.download-count-label{display:block;font-weight:700;font-size:1rem}
+.download-count-note{display:block;color:var(--muted,#a6afa0);font-size:.875rem;line-height:1.4;margin-top:3px}
+.download-count-status{display:block;color:var(--muted,#a6afa0);font-size:.875rem;margin-top:4px}
 </style>
 </head>
 <body>
 <header class="wrap masthead">
 <a href="#inizio" class="brand" aria-label="Strike Log, home"><span class="logo">SL</span><span class="wordmark">STRIKE <b>LOG</b><small>FISHING JOURNAL</small></span></a>
 <nav aria-label="Navigazione"><a href="#installazione">Installazione</a><a href="#funzioni">Tutte le funzioni</a><a href="#faq">FAQ</a></nav>
-<a class="button compact" href="StrikeLog-1.7.apk">Scarica APK</a>
+<a class="button compact" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica APK</a>
 </header>
 <main id="inizio">
 <section class="hero wrap" aria-labelledby="titolo">
@@ -32,7 +39,17 @@
 <p class="eyebrow"><span></span> DIARIO DI PESCA PER ANDROID</p>
 <h1 id="titolo">La tua pesca.<br><em>Il tuo diario.</em></h1>
 <p class="lead">Ogni cattura racconta una storia. Registra le tue uscite, organizza l'attrezzatura e ritrova le condizioni in cui hai pescato. Tutto in un unico diario personale.</p>
-<div class="actions"><a class="button primary" href="StrikeLog-1.7.apk">Scarica gratis per Android</a><a class="secondary" href="#installazione">Come installarla</a><a class="secondary" href="#funzioni">Tutte le funzioni</a></div>
+<div class="actions"><a class="button primary" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica gratis per Android</a><a class="secondary" href="#installazione">Come installarla</a><a class="secondary" href="#funzioni">Tutte le funzioni</a></div>
+<div class="download-count" aria-label="Contatore dei download dell’app">
+  <span class="download-count-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></span>
+  <div aria-live="polite">
+    <strong class="download-count-number" id="download-count">—</strong>
+    <span class="download-count-label">Download totali</span>
+    <span class="download-count-note">APK scaricati tramite GitHub Releases dal 2 gennaio 2027.</span>
+    <span class="download-count-status" id="download-count-status">Aggiornamento in corso…</span>
+    <noscript><span class="download-count-status">Attiva JavaScript per visualizzare il conteggio.</span></noscript>
+  </div>
+</div>
 <p class="meta">Versione 1.7 <span>·</span> APK 0,96 MB <span>·</span> Android 8.0 o successivo</p>
 <p class="quiet">APK firmato con la chiave ufficiale di Strike Log, da installare manualmente.</p>
 </div>
@@ -42,8 +59,8 @@
 
 <section class="section wrap guide" id="installazione">
 <div class="section-heading"><p class="eyebrow">DOWNLOAD E INSTALLAZIONE</p><h2>Installa Strike Log in pochi passaggi.</h2><p>Non serve un computer né registrarsi. Scarichi l’APK direttamente dal browser, senza passare da Google Play. Ti basta uno smartphone Android 8.0 o successivo e una connessione.</p></div>
-<div class="download-panel"><div><strong>Strike Log 1.7 per Android</strong><span>APK ufficiale firmato · 0,96 MB · gratuito</span></div><a class="button primary" href="StrikeLog-1.7.apk">Scarica il file APK</a></div>
-<div class="notice"><strong>Il download non parte?</strong><p>Apri questa pagina in Chrome o Samsung Internet, anziché nel browser integrato di ChatGPT, WhatsApp o altri social. Puoi anche aprire direttamente <a href="StrikeLog-1.7.apk">StrikeLog-1.7.apk</a> oppure tenere premuto il link e scegliere «Scarica link», se disponibile.</p></div>
+<div class="download-panel"><div><strong>Strike Log 1.7 per Android</strong><span>APK ufficiale firmato · 0,96 MB · gratuito</span></div><a class="button primary" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica il file APK</a></div>
+<div class="notice"><strong>Il download non parte?</strong><p>Apri questa pagina in Chrome o Samsung Internet, anziché nel browser integrato di ChatGPT, WhatsApp o altri social. Puoi anche aprire direttamente <a href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">StrikeLog-1.7.apk</a> oppure tenere premuto il link e scegliere «Scarica link», se disponibile.</p></div>
 <aside class="notice migration"><strong>Hai già la vecchia versione di prova (1.6 o precedente)?</strong><p>Prima di disinstallare, apri Strike Log, vai in <strong>Impostazioni › Esporta backup › Esporta</strong> e salva il file JSON in una cartella del telefono, ad esempio Download o Documenti. Verifica che il file sia presente fuori dall'app. Solo a quel punto disinstalla la versione di prova, installa la 1.7 e scegli <strong>Impostazioni › Importa backup</strong> per ripristinarlo. L'importazione sostituisce l'archivio corrente. Questo passaggio è necessario una sola volta per il cambio di firma.</p></aside>
 <h3 class="guide-subtitle">Prima installazione · passo dopo passo</h3>
 <ol class="steps install-steps">
@@ -77,10 +94,10 @@
 <article id="record-app"><h3>Record · primati personali</h3><ul><li>Record automatici per singola specie, incluse specie aggiunte dall'utente.</li><li>Lunghezza e peso massimi tra i pesci registrati e data del relativo primato.</li><li>Numero di catture per specie, aggiornato con le registrazioni.</li></ul></article>
 <article id="archivio-app"><h3>Impostazioni · privacy e backup</h3><ul><li>Interfaccia disponibile in italiano e inglese.</li><li>Archivio privato e persistente sul dispositivo, utilizzabile anche offline per le registrazioni locali.</li><li>Esportazione di tutti i dati e delle foto in un file JSON e importazione per ripristinare il diario.</li><li>Fino a sette copie giornaliere automatiche locali, quando disponibili; non sostituiscono un backup esterno.</li><li>Attivazione o disattivazione delle richieste di mappe e meteo; possibilità di eliminare l'archivio.</li><li>Nessun account social; la sincronizzazione automatica tra dispositivi non è disponibile.</li></ul></article>
 </div>
-<div class="feature-footer"><p>GPS, meteo e cartografia dipendono dai permessi, dalla connessione e dalla disponibilità dei relativi servizi. Il diario parte vuoto: statistiche e record sono calcolati esclusivamente dai dati registrati.</p><a class="button" href="StrikeLog-1.7.apk">Scarica gratis per Android</a></div>
+<div class="feature-footer"><p>GPS, meteo e cartografia dipendono dai permessi, dalla connessione e dalla disponibilità dei relativi servizi. Il diario parte vuoto: statistiche e record sono calcolati esclusivamente dai dati registrati.</p><a class="button" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica gratis per Android</a></div>
 </section>
 
-<section class="section wrap update"><div><p class="eyebrow">VERSIONE 1.7</p><h2>Un diario che si adatta a te.</h2><p>Prima versione con firma Android definitiva. Rimangono disponibili tutte le funzioni del diario, incluse le tecniche di pesca e le tipologie di esche personalizzabili. I futuri aggiornamenti firmati con la stessa chiave saranno compatibili con questa versione.</p></div><div class="update-card"><span>Ultimo aggiornamento</span><strong>1.7</strong><span>31 dicembre 2026</span><a class="button" href="StrikeLog-1.7.apk">Scarica l'APK</a></div></section>
+<section class="section wrap update"><div><p class="eyebrow">VERSIONE 1.7</p><h2>Un diario che si adatta a te.</h2><p>Prima versione con firma Android definitiva. Rimangono disponibili tutte le funzioni del diario, incluse le tecniche di pesca e le tipologie di esche personalizzabili. I futuri aggiornamenti firmati con la stessa chiave saranno compatibili con questa versione.</p></div><div class="update-card"><span>Ultimo aggiornamento</span><strong>1.7</strong><span>31 dicembre 2026</span><a class="button" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica l'APK</a></div></section>
 
 <section class="section wrap" id="faq"><div class="section-heading"><p class="eyebrow">DOMANDE FREQUENTI</p><h2>Da sapere prima di scaricare.</h2></div>
 <div class="questions">
@@ -90,7 +107,7 @@
 <details><summary>È disponibile anche per iPhone?</summary><p>L'APK è destinato soltanto ad Android. Non è installabile su iPhone.</p></details>
 <details><summary>È una versione definitiva?</summary><p>La 1.7 è firmata con la chiave ufficiale e verificata a livello software. Non è distribuita tramite Google Play e il funzionamento su tutti i modelli di smartphone non è stato certificato.</p></details>
 </div></section>
-<section class="wrap final-cta"><div><h2>Il prossimo lancio, una nuova storia.</h2><p>Porta con te il tuo diario di pesca.</p></div><a class="button primary" href="StrikeLog-1.7.apk">Scarica gratis per Android</a></section>
+<section class="wrap final-cta"><div><h2>Il prossimo lancio, una nuova storia.</h2><p>Porta con te il tuo diario di pesca.</p></div><a class="button primary" href="https://github.com/cmaximiliano81/strike-log-download/releases/download/v1.7/StrikeLog-1.7.apk">Scarica gratis per Android</a></section>
 </main>
 <footer class="wrap credit-footer">
   <div class="credit-card">
@@ -103,4 +120,48 @@
   </div>
   <a class="credit-privacy" href="#faq">Informazioni e privacy</a>
 </footer>
+<script>
+(() => {
+  const count = document.getElementById('download-count');
+  const status = document.getElementById('download-count-status');
+  const endpoint = 'https://api.github.com/repos/cmaximiliano81/strike-log-download/releases';
+  let lastAttempt = 0, running = false, previous = null;
+  async function refresh() {
+    if (running || Date.now() - lastAttempt < 60000) return;
+    running = true; lastAttempt = Date.now();
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    try {
+      let total = 0, current = 0, found = 0;
+      for (let page = 1; ; page++) {
+        const response = await fetch(endpoint + '?per_page=100&page=' + page, {signal: controller.signal});
+        if (!response.ok) throw new Error('Conteggio non disponibile');
+        const releases = await response.json();
+        if (!Array.isArray(releases)) throw new Error('Risposta inattesa');
+        for (const release of releases) {
+          if (release.draft) continue;
+          for (const asset of release.assets || []) {
+            if (!/^StrikeLog-[\w.-]+\.apk$/i.test(asset.name)) continue;
+            if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) throw new Error('Conteggio non valido');
+            total += asset.download_count; found++;
+            if (release.tag_name === 'v1.7' && asset.name === 'StrikeLog-1.7.apk') current += asset.download_count;
+          }
+        }
+        if (releases.length < 100) break;
+      }
+      if (!found || !Number.isSafeInteger(total)) throw new Error('APK non disponibile');
+      const fmt = new Intl.NumberFormat('it-IT');
+      count.textContent = fmt.format(total);
+      status.textContent = 'Versione 1.7: ' + fmt.format(current) + ' · Aggiornato automaticamente';
+      previous = total;
+    } catch (error) {
+      status.textContent = previous === null ? 'Conteggio temporaneamente non disponibile.' : 'Ultimo conteggio disponibile · aggiornamento non riuscito.';
+    } finally { clearTimeout(timeout); running = false; }
+  }
+  refresh();
+  window.addEventListener('focus', refresh);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+  setInterval(() => { if (!document.hidden) refresh(); }, 120000);
+})();
+</script>
 </body></html>
