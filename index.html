@@ -45,7 +45,7 @@
   <div aria-live="polite">
     <strong class="download-count-number" id="download-count">—</strong>
     <span class="download-count-label">Download edizione 1.0</span>
-    <span class="download-count-note">Download del file ufficiale 1.0 tramite GitHub Releases.</span>
+    <span class="download-count-note">Download del file ufficiale 1.0 registrati dopo l’azzeramento del contatore (2 gennaio 2027).</span>
     <span class="download-count-status" id="download-count-status">Aggiornamento in corso…</span>
     <noscript><span class="download-count-status">Attiva JavaScript per visualizzare il conteggio.</span></noscript>
   </div>
@@ -130,6 +130,7 @@
   const count = document.getElementById('download-count');
   const status = document.getElementById('download-count-status');
   const endpoint = 'https://api.github.com/repos/cmaximiliano81/strike-log-download/releases';
+  const initialDownloadCount = 2; // Download registrati prima dell’avvio del contatore pubblico.
   let lastAttempt = 0, running = false, previous = null;
   async function refresh() {
     if (running || Date.now() - lastAttempt < 60000) return;
@@ -156,9 +157,10 @@
       }
       if (!currentFound || !Number.isSafeInteger(current)) throw new Error('APK non disponibile');
       const fmt = new Intl.NumberFormat('it-IT');
-      count.textContent = fmt.format(current);
+      const publicDownloads = Math.max(0, current - initialDownloadCount);
+      count.textContent = fmt.format(publicDownloads);
       status.textContent = 'Conteggio aggiornato automaticamente';
-      previous = current;
+      previous = publicDownloads;
     } catch (error) {
       status.textContent = previous === null ? 'Conteggio temporaneamente non disponibile.' : 'Ultimo conteggio disponibile · aggiornamento non riuscito.';
     } finally { clearTimeout(timeout); running = false; }
